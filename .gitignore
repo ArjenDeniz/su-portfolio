@@ -1,0 +1,41 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel
+
+# Storyblok CLI credentials & cache
+# NOTE: storyblok/components.*.json IS committed — the content schema is
+# reviewable source. Only the CLI's local auth/cache is ignored.
+.storyblok/
+
+# Internal working docs, specs and notes. Not part of the public repo.
+docs/
+
+# Editors
+.idea
+.fleet
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
