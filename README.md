@@ -67,3 +67,16 @@ npm run preview   # preview the production build locally
 
 > `nuxt generate` is intentionally unused — hybrid rendering and ISR are
 > unavailable under static generation.
+
+## Licence
+
+This repository is dual-licensed, because the code and the content have
+different needs.
+
+| | Licence | Covers |
+| --- | --- | --- |
+| Code | [MIT](LICENSE) | Nuxt config, Vue components, visualisations, build tooling |
+| Content | [CC BY-NC 4.0](LICENSE-CONTENT) | Written posts, project descriptions, CV text, images, video, datasets |
+
+In short: reuse the code freely, including commercially. Reuse the writing and
+images with credit, for non-commercial purposes.
