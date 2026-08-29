@@ -5,9 +5,13 @@
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
+    "dev:https": "nuxt dev --https --https.domains localhost --https.validityDays 365",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "sb:pull": "storyblok components pull --space 294866556994741 --path storyblok",
+    "sb:push": "storyblok components push --space 294866556994741 --path storyblok",
+    "sb:types": "storyblok types generate --space 294866556994741 --path storyblok --strict"
   },
   "dependencies": {
     "@nuxt/image": "^2.1.0",

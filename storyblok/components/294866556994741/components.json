@@ -1,0 +1,118 @@
+[
+  {
+    "name": "feature",
+    "display_name": null,
+    "description": null,
+    "created_at": "2026-08-29T10:47:40.543Z",
+    "updated_at": "2026-08-29T10:47:40.543Z",
+    "id": 214265284788302,
+    "schema": {
+      "name": {
+        "type": "text",
+        "id": "6OiEhx0wSmS8FwQDa6x5ew"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "feature",
+    "component_group_uuid": null,
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "grid",
+    "display_name": null,
+    "description": null,
+    "created_at": "2026-08-29T10:47:40.530Z",
+    "updated_at": "2026-08-29T10:47:40.530Z",
+    "id": 214265284735053,
+    "schema": {
+      "columns": {
+        "type": "bloks",
+        "id": "VGkgEp9nR66MR4a2xVMQRA"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "grid",
+    "component_group_uuid": null,
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "page",
+    "display_name": null,
+    "description": null,
+    "created_at": "2026-08-29T10:47:40.502Z",
+    "updated_at": "2026-08-29T10:47:40.502Z",
+    "id": 214265284620363,
+    "schema": {
+      "body": {
+        "type": "bloks",
+        "id": "-Cjln2N9TWa-nHBpcHbyTQ"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": true,
+    "preview_tmpl": null,
+    "is_nestable": false,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "page",
+    "component_group_uuid": null,
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "teaser",
+    "display_name": null,
+    "description": null,
+    "created_at": "2026-08-29T10:47:40.517Z",
+    "updated_at": "2026-08-29T10:47:40.517Z",
+    "id": 214265284681804,
+    "schema": {
+      "headline": {
+        "type": "text",
+        "id": "CIQMr6xlQ-i_mcIVt4NQew"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "teaser",
+    "component_group_uuid": null,
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  }
+]
